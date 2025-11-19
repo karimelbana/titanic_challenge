@@ -1,0 +1,6 @@
+Write a pyhton code that implements a machine learning algorithm that:
+1. analysis the titanic dataset (EDA)
+2. how many passengers survived?
+3. how many children were on board?
+4. train a classification machine learning model to predict the survival
+5. optimize the hyperparameters of the schikit-learn pipeline using GridSearchCV
